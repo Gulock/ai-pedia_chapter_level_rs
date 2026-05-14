@@ -1,0 +1,47 @@
+# macOS / editor noise
+.DS_Store
+**/.DS_Store
+.vscode/
+
+# Python cache and local environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local tool caches
+.mplconfig/
+.ipynb_checkpoints/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Generated scratch/output directories
+tmp/
+outputs/
+
+# Project documents/assets kept local
+md/
+figures/
+xiuyuan_zhang_project_report.pdf
+
+# Office temporary lock files
+~$*
+
+# Logs
+*.log

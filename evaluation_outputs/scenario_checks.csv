@@ -1,0 +1,24 @@
+scenario_id,title,check_name,status,detail
+S1,Cold Start,A recommendation is produced,PASS,Returned 1 recommendation(s).
+S1,Cold Start,Only starter chapters are recommended,PASS,All recommended chapters have no prerequisites.
+S1,Cold Start,Top recommendation is the first foundation chapter,PASS,Top-1 recommendation is C1_CH1.
+S1,Cold Start,No prerequisite violations occur,PASS,All recommended chapters satisfy prerequisites.
+S2,After First Chapter,Top recommendation follows the course sequence,PASS,Top-1 recommendation is the expected follow-up chapter C1_CH2.
+S2,After First Chapter,Completed content is not re-recommended without weakness,PASS,Completed chapter C1_CH1 is hidden when mastery is neutral.
+S2,After First Chapter,Unlocked cross-course content can appear,PASS,Cross-course chapter C5_CH1 appears after being unlocked by C1_CH1.
+S2,After First Chapter,Locked math content stays hidden,PASS,C2_CH1 is correctly withheld because C1_CH3 is not completed yet.
+S2,After First Chapter,No prerequisite violations occur,PASS,All recommended chapters satisfy prerequisites.
+S3,After Two Chapters,Top recommendation is the third chapter in the sequence,PASS,Top-1 recommendation is C1_CH3.
+S3,After Two Chapters,Previously completed chapters stay hidden,PASS,Completed chapters are not re-recommended in the neutral state.
+S3,After Two Chapters,No prerequisite violations occur,PASS,All recommended chapters satisfy prerequisites.
+S4,Remedial Trigger,Weak concept mastery drops below the review threshold,PASS,"Average mastery for ['CON01', 'CON02'] dropped to 0.171."
+S4,Remedial Trigger,The completed weak chapter becomes top-1 review content,PASS,C1_CH1 becomes the top review recommendation.
+S4,Remedial Trigger,The recommendation explanation acknowledges review behavior,PASS,Top recommendation explicitly includes the review reason.
+S4,Remedial Trigger,No prerequisite violations occur,PASS,All recommended chapters satisfy prerequisites.
+S5,Remedial Recovery,Weak concept mastery recovers above the review threshold,PASS,Average mastery recovered to 0.594.
+S5,Remedial Recovery,The old review item disappears after recovery,PASS,C1_CH1 is no longer recommended once mastery recovers.
+S5,Remedial Recovery,The system returns to forward progression,PASS,Top-1 recommendation returns to C1_CH2.
+S5,Remedial Recovery,No prerequisite violations occur,PASS,All recommended chapters satisfy prerequisites.
+S6,Cross-Course Unlock Frontier,Only newly unlocked cross-course starters remain,PASS,"Recommendations match the expected unlocked frontier: ['C2_CH1', 'C5_CH1', 'C6_CH1']."
+S6,Cross-Course Unlock Frontier,Deeper locked chapters remain hidden,PASS,Locked downstream chapters are correctly withheld.
+S6,Cross-Course Unlock Frontier,No prerequisite violations occur,PASS,All recommended chapters satisfy prerequisites.

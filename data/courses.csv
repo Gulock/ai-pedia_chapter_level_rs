@@ -1,0 +1,7 @@
+course_id,title,description
+C1,Introduction to AI and Machine Learning,"High-level overview of Artificial Intelligence and Machine Learning, basic terminology, and main problem types."
+C2,Math Foundations for Machine Learning,"Key mathematical concepts needed for ML, including vectors, matrices, gradients, and probability."
+C3,Classical Machine Learning Algorithms,"Core supervised and unsupervised ML algorithms such as linear regression, logistic regression, k-NN, and decision trees."
+C4,Neural Networks and Deep Learning,"Fundamental ideas behind neural networks, from perceptrons to modern feedforward networks and training procedures."
+C5,Ethics and Responsible AI,"Social and ethical aspects of AI systems, including bias, fairness, privacy, and explainability."
+C6,Practical Machine Learning Workflow,"End-to-end ML pipeline from raw data to deployed model, including preprocessing, feature engineering, and model selection."

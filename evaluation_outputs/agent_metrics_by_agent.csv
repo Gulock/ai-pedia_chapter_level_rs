@@ -1,0 +1,22 @@
+algorithm,agent,pvr,sequence_adherence,weak_concept_recall_at_k,avg_remedial_response_time,coverage,fail_events,unresolved_fail_events,turns,recommendation_cycles
+Content + Prereqs,Goal-Driven Learner,0.0,0.16666666666666666,,,0.4444444444444444,0,0,6,12
+Content + Prereqs,Linear Learner,0.0,0.16666666666666666,,,0.5,0,0,6,12
+Content + Prereqs,Struggling Learner,0.0,,0.0,,0.6666666666666666,2,2,8,16
+Content-Only,Goal-Driven Learner,0.5555555555555556,0.16666666666666666,,,0.5,0,0,6,12
+Content-Only,Linear Learner,0.5833333333333334,0.16666666666666666,,,0.5,0,0,6,12
+Content-Only,Struggling Learner,0.7708333333333334,,0.0,,0.6666666666666666,2,2,8,16
+Full Hybrid,Goal-Driven Learner,0.0,0.6666666666666666,,,0.4444444444444444,0,0,6,12
+Full Hybrid,Linear Learner,0.0,1.0,,,0.5,0,0,6,12
+Full Hybrid,Struggling Learner,0.0,,1.0,0.0,0.3333333333333333,2,0,7,14
+Hybrid w/o Continuity,Goal-Driven Learner,0.0,0.5,,,0.4444444444444444,0,0,6,12
+Hybrid w/o Continuity,Linear Learner,0.0,0.6666666666666666,,,0.5,0,0,6,12
+Hybrid w/o Continuity,Struggling Learner,0.0,,1.0,0.0,0.3333333333333333,2,0,8,16
+Hybrid w/o Review Override,Goal-Driven Learner,0.0,0.6666666666666666,,,0.4444444444444444,0,0,6,12
+Hybrid w/o Review Override,Linear Learner,0.0,1.0,,,0.5,0,0,6,12
+Hybrid w/o Review Override,Struggling Learner,0.0,,0.0,6.0,0.6666666666666666,2,1,8,16
+Hybrid w/o Weakness,Goal-Driven Learner,0.0,0.6666666666666666,,,0.4444444444444444,0,0,6,12
+Hybrid w/o Weakness,Linear Learner,0.0,1.0,,,0.5,0,0,6,12
+Hybrid w/o Weakness,Struggling Learner,0.0,,0.0,6.0,0.6666666666666666,2,1,8,16
+Random,Goal-Driven Learner,0.0,0.4166666666666667,,,0.5555555555555556,0,0,60,120
+Random,Linear Learner,0.0,0.4,,,0.5,0,0,60,120
+Random,Struggling Learner,0.0,,0.0,5.0,0.8333333333333334,20,19,80,160
